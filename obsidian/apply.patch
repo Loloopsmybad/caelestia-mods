@@ -251,7 +251,7 @@
              if post_hook := cfg.get("postHook"):
 --- a/caelestia/utils/theme.py	2026-12-04
 +++ b/caelestia/utils/theme.py	2026-12-04
-@@ -544,6 +544,91 @@
+@@ -544,6 +544,100 @@
  """
  
  
@@ -308,6 +308,15 @@
 +  --h5-color: #{c("onSurfaceVariant")};
 +  --h6-color: #{c("onSurface", "onBackground")};
 +
++  /* Code blocks: a slightly lighter tile with high-contrast text */
++  --code-background: #{c(
++      "surfaceContainerHigh" if mode == "dark" else "surfaceContainerLowest",
++      "surfaceContainer",
++      "surface",
++  )};
++  --code-normal: #{c("onSurface", "onBackground")};
++  --code-comment: #{c("onSurfaceVariant")};
++
 +  --highlight-low: #{c("surfaceContainerLow", "surface")};
 +  --highlight-med-rgb: {rgb(c("surfaceContainer", "surfaceContainerLow", "surface"))};
 +  --highlight-high: #{c("surfaceContainerHigh", "surfaceContainer", "surface")};
@@ -343,7 +352,7 @@
  @log_exception
  def apply_obsidian(colours: dict[str, str], mode: str) -> None:
      scheme = get_scheme()
-@@ -575,9 +660,13 @@
+@@ -575,9 +669,13 @@
  
      dark = colours if mode == "dark" else other
      light = colours if mode == "light" else other

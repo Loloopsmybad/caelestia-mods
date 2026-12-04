@@ -597,6 +597,15 @@ def _underwater_override(mode: str, colours: dict[str, str]) -> str:
   --h5-color: #{c("onSurfaceVariant")};
   --h6-color: #{c("onSurface", "onBackground")};
 
+  /* Code blocks: a slightly lighter tile with high-contrast text */
+  --code-background: #{c(
+      "surfaceContainerHigh" if mode == "dark" else "surfaceContainerLowest",
+      "surfaceContainer",
+      "surface",
+  )};
+  --code-normal: #{c("onSurface", "onBackground")};
+  --code-comment: #{c("onSurfaceVariant")};
+
   --highlight-low: #{c("surfaceContainerLow", "surface")};
   --highlight-med-rgb: {rgb(c("surfaceContainer", "surfaceContainerLow", "surface"))};
   --highlight-high: #{c("surfaceContainerHigh", "surfaceContainer", "surface")};
