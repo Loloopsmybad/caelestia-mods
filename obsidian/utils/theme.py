@@ -587,6 +587,7 @@ def _underwater_override(mode: str, colours: dict[str, str]) -> str:
   --muted: #{c("onSurfaceVariant")};
   --subtle: #{c("outline", "onSurfaceVariant")};
   --text: #{c("onSurface", "onBackground")};
+  --bold-color: #{c("primary")};
 
   /* Headings (and their underline) use the scheme's accent colours */
   --h1-color: #{c("primary")};
@@ -616,7 +617,14 @@ def _underwater_css(dark: dict[str, str], light: dict[str, str]) -> str:
         base = fh.read()
     newline = "\r\n" if "\r\n" in base else "\n"
     overrides = "\n".join(
-        (_underwater_override("dark", dark), _underwater_override("light", light))
+        (
+            _underwater_override("dark", dark),
+            _underwater_override("light", light),
+            "/* One blank line between the h1 text and its underline */\n"
+            ".HyperMD-header.HyperMD-header-1, h1 {\n"
+            "  padding-bottom: 1em !important;\n"
+            "}\n",
+        )
     ).replace("\n", newline)
     return base + newline + overrides
 
