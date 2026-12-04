@@ -592,10 +592,10 @@ def _underwater_override(mode: str, colours: dict[str, str]) -> str:
   /* Headings (and their underline) use the scheme's accent colours */
   --h1-color: #{c("primary")};
   --h2-color: #{c("primaryFixedDim", "primary")};
-  --h3-color: #{c("secondary")};
-  --h4-color: #{c("tertiary")};
-  --h5-color: #{c("onSurfaceVariant")};
-  --h6-color: #{c("onSurface", "onBackground")};
+  --h3-color: #{c("primary")};
+  --h4-color: #{c("primaryFixedDim", "primary")};
+  --h5-color: #{c("secondary")};
+  --h6-color: #{c("tertiary", "primary")};
 
   /* Code blocks: a slightly lighter tile with high-contrast text */
   --code-background: #{c(
