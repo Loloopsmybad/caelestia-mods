@@ -574,8 +574,8 @@ def _underwater_override(mode: str, colours: dict[str, str]) -> str:
   --iris-rgb: {rgb(c("secondaryFixedDim", "tertiary"))};
 
   --base: #{c("background", "surface")};
-  --surface-rgb: {rgb(c("surfaceContainerLowest", "surface"))};
-  --overlay: #{c("surfaceContainerHigh", "surfaceVariant", "surface")};
+  --surface-rgb: {rgb(c("surface", "surfaceContainerLow"))};
+  --overlay: #{c("surfaceContainer", "surfaceVariant", "surface")};
 
   --muted: #{c("onSurfaceVariant")};
   --subtle: #{c("outline", "onSurfaceVariant")};
