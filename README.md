@@ -120,7 +120,7 @@ Palette colors remain property of their upstream authors: Catppuccin, Tokyo Nigh
 
 Hooks into `caelestia`'s `theme.py`.
 
-Every `caelestia scheme set` writes the active scheme into each vault listed in `~/.config/obsidian/obsidian.json` — theme CSS + `appearance.json` mode/accent.
+Every `caelestia scheme set` writes the active scheme into each vault listed in `~/.config/obsidian/obsidian.json` — theme CSS + `appearance.json` mode/accent. The theme CSS is the bundled [Underwater](obsidian/underwater/theme.css) theme; only its colour variables are regenerated per scheme, so switching themes never changes layout, fonts or other styling. The template is installed to `~/.config/caelestia/underwater.css`.
 
 ```bash
 bash obsidian/install.sh

@@ -21,6 +21,11 @@ if [ ! -f "$FILE" ]; then
     exit 1
 fi
 
+echo "Installing Underwater CSS template ..."
+mkdir -p "$HOME/.config/caelestia"
+cp "$REPO_DIR/obsidian/underwater/theme.css" "$HOME/.config/caelestia/underwater.css"
+echo "  [ok] ~/.config/caelestia/underwater.css"
+
 echo "Installing Obsidian hook into $FILE ..."
 
 if grep -q "def apply_obsidian" "$FILE" 2>/dev/null; then
