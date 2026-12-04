@@ -577,9 +577,24 @@ def _underwater_override(mode: str, colours: dict[str, str]) -> str:
   --surface-rgb: {rgb(c("surface", "surfaceContainerLow"))};
   --overlay: #{c("surfaceContainer", "surfaceVariant", "surface")};
 
+  /* Note/pane backgrounds ("tiles") follow the active scheme in both modes */
+  --background-primary: #{c("surface", "background")};
+  --background-primary-alt: #{c("surfaceContainer", "surfaceVariant", "surface")};
+  --background-secondary: #{c("surface", "background")};
+  --background-secondary-alt: #{c("surfaceContainer", "surfaceVariant", "surface")};
+  --background-modifier-form-field: #{c("surfaceContainer", "surface")};
+
   --muted: #{c("onSurfaceVariant")};
   --subtle: #{c("outline", "onSurfaceVariant")};
   --text: #{c("onSurface", "onBackground")};
+
+  /* Headings (and their underline) use the scheme's accent colours */
+  --h1-color: #{c("primary")};
+  --h2-color: #{c("primaryFixedDim", "primary")};
+  --h3-color: #{c("secondary")};
+  --h4-color: #{c("tertiary")};
+  --h5-color: #{c("onSurfaceVariant")};
+  --h6-color: #{c("onSurface", "onBackground")};
 
   --highlight-low: #{c("surfaceContainerLow", "surface")};
   --highlight-med-rgb: {rgb(c("surfaceContainer", "surfaceContainerLow", "surface"))};
